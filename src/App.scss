@@ -1,0 +1,52 @@
+body {
+    background-color: #ffffff;
+}
+
+.why-choose-us {
+    width: 100vw;
+    .container {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        gap: 1rem;
+        justify-content: center;
+        align-items: center;
+    }
+    .title {
+        color: #1e1e1e;
+        font-family: "Gilroy-Bold";
+        flex-basis: 25%;
+        text-align: left;
+    }
+    .reasons {
+        flex: 1;
+        // flex;
+    }
+    .why-choose-reason {
+        color: #1e1e1e;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        font-family: "Gilroy-Light";
+        text-align: left;
+
+        .heading {
+            font-family: "Gilroy-Bold";
+        }
+        .desc {
+        }
+        .more-info {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #e58411;
+            span {
+            }
+            svg {
+            }
+        }
+    }
+}
+
+.product-card {
+}
